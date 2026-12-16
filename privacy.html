@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VC Manager Pro – Privacy Policy</title>
+<style>
+  :root { --text:#1f2329; --muted:#6b7280; --line:#e1e4e8; --accent:#2563eb; --bg:#f7f8fa; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 60px; background:#fff; border-left:1px solid var(--line); border-right:1px solid var(--line); min-height:100vh; box-sizing:border-box; }
+  h1 { font-size:28px; margin:0 0 4px; } h2 { font-size:19px; margin:28px 0 6px; }
+  .muted { color:var(--muted); } a { color:var(--accent); }
+  .note { background:#eef3fe; border:1px solid #d6e2fc; padding:12px 14px; border-radius:6px; }
+  li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="muted">VC Manager Pro · Last updated: 16 December 2026</p>
+
+<p class="note">VC Manager Pro is an independent internship project. It is not an official
+product of, or endorsed by, Indian Oil Corporation Limited (IOCL) or any other organisation.</p>
+
+<h2>What the app is</h2>
+<p>VC Manager Pro is a Windows desktop application that helps a person schedule video
+meetings. It reads meeting requests from the Gmail mailbox that the user connects, creates
+the meeting on the user's own Zoom or Microsoft Teams account, and e-mails the invitation
+from that mailbox. Everything runs on the user's own computer; there is no VC Manager Pro
+server.</p>
+
+<h2>Google user data the app accesses</h2>
+<ul>
+  <li><strong>Read e-mail (gmail.readonly)</strong>: to find new messages that ask for a
+  meeting, read their date, time, subject and participants, and check that an invitation was
+  really sent (by looking in Sent Mail).</li>
+  <li><strong>Send e-mail (gmail.send)</strong>: to send the meeting invitation that the user
+  approved, from the connected mailbox, to the recipients the user allowed.</li>
+</ul>
+<p>The app does not delete, label, move or change any e-mail, does not download attachments
+and does not access contacts, Drive or any other Google service.</p>
+
+<h2>How the data is used and stored</h2>
+<ul>
+  <li>Data is processed only on the user's computer. Meeting details, message identifiers and
+  the history of what the app did are stored in a local database in the user's Windows profile
+  (<code>%LOCALAPPDATA%\VCLinkAssistant</code>).</li>
+  <li>Sign-in tokens are stored only in Windows Credential Manager on that computer and are
+  never written to files, logs or the database.</li>
+  <li>Logs never contain e-mail bodies, tokens or meeting links.</li>
+  <li>Google user data is used only to provide the meeting-scheduling features described above
+  and is never sold, never used for advertising, and never transferred to anyone except as
+  needed to send the invitation the user approved.</li>
+  <li>The developer has no access to any user's data: it never leaves the user's computer
+  except when the app calls Google, Zoom or Microsoft on the user's behalf.</li>
+</ul>
+
+<h2>Limited Use</h2>
+<p>VC Manager Pro's use and transfer to any other app of information received from Google APIs
+will adhere to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Other services</h2>
+<p>If the user connects Zoom or Microsoft 365, the app creates meetings and, for Microsoft,
+may send e-mail through those accounts in the same local way. Their own privacy policies apply
+to data held by those services.</p>
+
+<h2>Removing your data</h2>
+<ul>
+  <li>Sign out in the app (Settings → Connections) to delete the saved sign-in from this
+  computer.</li>
+  <li>Revoke the app's access at any time at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Uninstall the app and delete the folder <code>%LOCALAPPDATA%\VCLinkAssistant</code> to
+  remove all locally stored data.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not intended for children under 13.</p>
+
+<h2>Changes</h2>
+<p>Changes to this policy are published on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/iocl-vcmanager/vc-manager-pro/issues">https://github.com/iocl-vcmanager/vc-manager-pro/issues</a>, or write to the support e-mail shown on Google's sign-in consent screen for VC Manager Pro.</p>
+<p><a href="index.html">← VC Manager Pro home</a></p>
+</main>
+</body>
+</html>
